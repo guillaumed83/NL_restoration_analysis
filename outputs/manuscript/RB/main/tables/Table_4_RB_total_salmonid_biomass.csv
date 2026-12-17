@@ -1,0 +1,6 @@
+"habitat","year","quantity_100m2_units","total_salmonid_biomass_g","numerical_source"
+"Destroyed",,570,23940,"manuscript/Scruton et al. (2005) retained constant"
+"Compensatory 2000",2000,100,19311.138628815,"outputs/RB/replacement_capacity.csv:q50"
+"Compensatory 2001",2001,100,24265.5420301853,"outputs/RB/replacement_capacity.csv:q50"
+"Compensatory 2002",2002,100,34820.7536866815,"outputs/RB/replacement_capacity.csv:q50"
+"Compensatory 2015",2015,100,17803.2248645354,"outputs/RB/replacement_capacity.csv:q50"

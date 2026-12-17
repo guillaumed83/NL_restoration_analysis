@@ -1,0 +1,25 @@
+model {
+  mu_p ~ dnorm(0, 0.001); sigma_p ~ dunif(0,10); tau_p <- 1/(sigma_p*sigma_p)
+  for (sl in 1:4) {
+    sigma_year[sl] ~ dunif(0,10); tau_year[sl] <- 1/(sigma_year[sl]*sigma_year[sl])
+    sigma_beta[sl] ~ dunif(0,10); tau_beta[sl] <- 1/(sigma_beta[sl]*sigma_beta[sl])
+    log_mu_d[sl] ~ dnorm(-2.3,0.001); sigma_d[sl] ~ dunif(0,10); tau_d[sl] <- 1/(sigma_d[sl]*sigma_d[sl])
+    psi[sl] ~ dbeta(1,1)
+  }
+  for (k in 2:n_hab) { for (sl in 1:4) { mu_beta_hab[k,sl] ~ dnorm(0,0.001) } }
+  for (y in 1:n_years) { for (sl in 1:4) {
+      beta_hab_year[y,1,sl] <- 0
+      for (k in 2:n_hab) { beta_hab_year[y,k,sl] ~ dnorm(mu_beta_hab[k,sl],tau_beta[sl]) }
+      alpha_year[y,sl] ~ dnorm(0,tau_year[sl])
+    }
+  }
+  for (i in 1:n_units) {
+    logit_p[i] ~ dnorm(mu_p,tau_p); p[i] <- ilogit(logit_p[i]); z[i] ~ dbern(psi[sl_idx[i]])
+    log_d[i] ~ dnorm(log_mu_d[sl_idx[i]]+alpha_year[year_idx[i],sl_idx[i]]+beta_hab_year[year_idx[i],hab_idx[i],sl_idx[i]],tau_d[sl_idx[i]])
+    d[i] <- exp(log_d[i]); lambda[i] <- z[i]*d[i]*area[i]+1.0E-6; N[i] ~ dpois(lambda[i])
+    C[i,1] ~ dbin(p[i],N[i]); N_rem[i,2] <- N[i]-C[i,1]; C[i,2] ~ dbin(p[i],N_rem[i,2]); N_rem[i,3] <- N[i]-C[i,1]-C[i,2]; C[i,3] ~ dbin(p[i],N_rem[i,3])
+    log_lik[i] <- logdensity.bin(C[i,1],p[i],N[i])+logdensity.bin(C[i,2],p[i],N_rem[i,2])+logdensity.bin(C[i,3],p[i],N_rem[i,3])
+    log_d_rep[i] ~ dnorm(log_mu_d[sl_idx[i]]+alpha_year[year_idx[i],sl_idx[i]]+beta_hab_year[year_idx[i],hab_idx[i],sl_idx[i]],tau_d[sl_idx[i]])
+  }
+  p_mean <- ilogit(mu_p)
+}

@@ -1,0 +1,4 @@
+repository,tag,visibility,study,asset_name,bytes,sha256
+guillaumed83/NL_restoration_analysis,v1.0,public,PB,restoration-fits-PB-v1.0.zip,311331350,28fa2dd3212e20f41fcbf591c9d537d007a2da0442000dcbda11a518f6d69470
+guillaumed83/NL_restoration_analysis,v1.0,public,RB,restoration-fits-RB-v1.0.zip,458680142,9562dcd01ce8d80d318408ea662782f1b84d1446c13c28620e310bce77863ba4
+guillaumed83/NL_restoration_analysis,v1.0,public,GC,restoration-fits-GC-v1.0.zip,690481341,33711fe7f06d664ac18720c9bec810b85e826e2f185c711d0f1a3eda6172cf04

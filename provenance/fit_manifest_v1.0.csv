@@ -1,0 +1,17 @@
+study,model,expected_relative_path,original_bytes,original_sha256,bundle_name,acceptance_decision,manuscript_primary
+PB,M12_did_restoration,fits/PB/fit_M12_did_restoration.rds,77154621,898bec67e9119f0ae52f59a4a1955507923f2d68b1a4e1c8000ebfd5d19dcdaa,restoration-fits-PB-v1.0.zip,ACCEPT,TRUE
+PB,M12_psl_did_restoration,fits/PB/fit_M12_psl_did_restoration.rds,78870846,9c89fd2b45ce87a42b4b1037b4ce45f794a741e74f0c7c288ab691141e1c203c,restoration-fits-PB-v1.0.zip,ACCEPT,FALSE
+PB,M12_zip_did_restoration,fits/PB/fit_M12_zip_did_restoration.rds,77214363,28113764b01b45965b66c343560736166498f7b4884640d628d7f2349d974b4c,restoration-fits-PB-v1.0.zip,ACCEPT,FALSE
+PB,M12_zip_trt_psi_did_restoration,fits/PB/fit_M12_zip_trt_psi_did_restoration.rds,78090874,20e7411a53f2263c6dcf496eab1109ed0ff01a259dbfabe98b20f42495f524f7,restoration-fits-PB-v1.0.zip,ACCEPT,FALSE
+RB,M13,fits/RB/fit_M13.rds,74212240,23f840f53c77cd290fc4db4b6cfcb4e8c7c80c376eec0c090972874a59dd8238,restoration-fits-RB-v1.0.zip,ACCEPT_WITH_CAVEAT,FALSE
+RB,M13b,fits/RB/fit_M13b.rds,75506880,2774839c177d7661b3aee4cbf8dbc03d4c72120910729135a2658c0fb7d8d844,restoration-fits-RB-v1.0.zip,ACCEPT_WITH_CAVEAT,FALSE
+RB,M13c,fits/RB/fit_M13c.rds,76515434,f1423c2ecc6782d507072a6231592f311a578652e668a03ac598640a7b244e45,restoration-fits-RB-v1.0.zip,ACCEPT_WITH_CAVEAT,TRUE
+RB,m13c_psl,fits/RB/fit_m13c_psl.rds,78178303,4088d29c694c5c83e3f0f992af4d77e704c60196a8b0cb3c7f6ad95ebe8c9ccb,restoration-fits-RB-v1.0.zip,FAIL,FALSE
+RB,m13c_zip,fits/RB/fit_m13c_zip.rds,76711623,cb6950a70af03ea740863de2586a250c9509bcd558fa3915d5f17dadb8172946,restoration-fits-RB-v1.0.zip,ACCEPT_WITH_CAVEAT,FALSE
+RB,m13c_zip_trt_psi,fits/RB/fit_m13c_zip_trt_psi.rds,77554906,2cd3a552b7ce6bc7a564bf3b389930be69098935639f3d8ddb56b09184b01740,restoration-fits-RB-v1.0.zip,ACCEPT_WITH_CAVEAT,FALSE
+GC,M13,fits/GC/fit_M13.rds,110514370,1e944d5aa16e994fb39fa4618ab1cb9b6b5f966c9fbe5990beb085a0480128da,restoration-fits-GC-v1.0.zip,ACCEPT,FALSE
+GC,M13b,fits/GC/fit_M13b.rds,114003863,1484ae1fe279d1631aacfed6ed9b5f6bf8cf69e928d044434c58af0c16fea4ca,restoration-fits-GC-v1.0.zip,FAIL,FALSE
+GC,M13c,fits/GC/fit_M13c.rds,115480485,e7d90f94b26320e268cb5738829e1ef1aa0bf9c97375c69f69d73e5188dd29bd,restoration-fits-GC-v1.0.zip,ACCEPT,TRUE
+GC,m13c_psl,fits/GC/fit_m13c_psl.rds,117176568,bb77ee24d8b5f885c0691886c19f01eff2a23ce576a0bec99cc6c622f8d17e9b,restoration-fits-GC-v1.0.zip,ACCEPT,FALSE
+GC,m13c_zip,fits/GC/fit_m13c_zip.rds,115847451,fdc0fe85da47219f6bc4dc94b5cd416bde8a61a066bb6a6b258f03ae72d5c7cb,restoration-fits-GC-v1.0.zip,ACCEPT_WITH_CAVEAT,FALSE
+GC,m13c_zip_hab_psi,fits/GC/fit_m13c_zip_hab_psi.rds,117457848,81670b9ff2e6d3d02661307a397abd5c0771168722e21a58366bc35525508c86,restoration-fits-GC-v1.0.zip,ACCEPT_WITH_CAVEAT,FALSE

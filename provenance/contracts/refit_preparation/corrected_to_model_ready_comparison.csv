@@ -1,0 +1,13 @@
+"study","check","status","detail","model_ready_rows"
+"PB","row_count","PASS","160",160
+"PB","column_order","PASS","15",160
+"PB","key_order","PASS","160",160
+"PB","all_values","PASS","15 columns",160
+"RB","row_count","PASS","160",160
+"RB","column_order","PASS","27",160
+"RB","key_order","PASS","160",160
+"RB","all_values","PASS","27 columns",160
+"GC","row_count","PASS","232",232
+"GC","column_order","PASS","22",232
+"GC","key_order","PASS","232",232
+"GC","all_values","PASS","22 columns",232

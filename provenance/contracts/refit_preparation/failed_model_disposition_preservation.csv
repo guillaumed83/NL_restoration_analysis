@@ -1,0 +1,3 @@
+"study","model","authority_role","convergence_decision","manuscript_primary","spec11_authority_role","spec11_convergence_decision","spec11_manuscript_primary","unchanged","status"
+"RB","m13c_psl","PSL_sensitivity","FAIL",FALSE,"PSL_sensitivity","FAIL",FALSE,TRUE,"PASS_UNCHANGED"
+"GC","M13b","unpooled_comparator","FAIL",FALSE,"unpooled_comparator","FAIL",FALSE,TRUE,"PASS_UNCHANGED"

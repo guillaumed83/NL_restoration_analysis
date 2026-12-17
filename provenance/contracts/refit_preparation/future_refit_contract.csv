@@ -1,0 +1,8 @@
+"item","value","status"
+"call_surface","run_refit_PB/RB/GC(model, output_dir)","VERIFIED_STATIC"
+"model_cardinality","exactly one retained model","VERIFIED_STATIC"
+"destination","fits/refit_candidates/<run_id>/<study>/fit_<model>.rds","VERIFIED_STATIC"
+"accepted_fit_overwrite","prohibited","VERIFIED_STATIC"
+"CLI_behavior","preparation-only with or without --prepare-only","VERIFIED_STATIC"
+"candidate_object","study/model_id + samples/frame + corrected/model/monitor/init provenance + runtime versions/session/timing/warnings","VERIFIED_STATIC"
+"compatibility","NOT_RUN; historical JAGS version UNKNOWN_NOT_RECORDED","NOT_RUN"
