@@ -43,8 +43,6 @@ Rscript --vanilla scripts/explore_RB.R
 Rscript --vanilla scripts/explore_GC.R
 ```
 
-The manuscript table writer creates CSV only; Word tables are intentionally out of scope. The exact 20-file manuscript snapshot below `outputs/manuscript/` is eligible for tracking, while other manuscript products and all products below `outputs/exploratory/` remain ignored. The seven presentation-refined PNGs are Figures 2, 3, 4, 6, 7, 8, and 9; their scientific values, keys, model decisions, probabilities, and conclusions are unchanged. Figure 2 uses horizontal probability text without leader segments and plotmath superscripts for biomass units. Figures 3, 4, 6, 7, 8, and 9 use the original manuscript-script structure: component axis titles are blank, one centered y-axis title occupies a dedicated left column for each two-row block, and `Year` occupies a dedicated row below each block. Figure 3 uses the same publication-scale tick, panel-title, axis-title, and legend typography as the other refined multi-panel figures. Figures 3, 6, and 8 use plotmath unit superscripts. Figure 9 uses the established restoration orange for its interval and point layers.
-
 ## Preparation, summaries, and fitting
 
 The three preparation entrypoints are safe definition/preparation commands and do not fit models:
@@ -74,4 +72,4 @@ RB `m13c_psl` and GC `M13b` remain historically failed/excluded exactly as recor
 
 `provenance/VERIFICATION.md` records the final acceptance boundary and results. `provenance/accepted_products.csv`, `provenance/manuscript_outputs.csv`, `provenance/source_inventory.csv`, and `provenance/external_assets.csv` define the compact accepted inputs, exact manuscript snapshot, source set, and external-fit requirements. Detailed historical evidence remains in the preserved local archive, not this repository.
 
-No project license was present at curation time. Licensing remains a publication decision; this local source preparation does not publish or grant rights.
+
