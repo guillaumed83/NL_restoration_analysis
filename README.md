@@ -8,7 +8,7 @@ Repository: <https://github.com/guillaumed83/NL_restoration_analysis>
 
 The included compact CSVs support model reporting and presentation generation without posterior fits. The 16 retained posterior `.rds` files are deliberately external to Git because they are large scientific assets. Their recorded decision distribution is 7 `ACCEPT`, 7 `ACCEPT_WITH_CAVEAT`, and 2 `FAIL`; the failed RB `m13c_psl` and GC `M13b` routes are retained as historical records but excluded from accepted summary generation. The exact files are published separately with the [v1.0 release](https://github.com/guillaumed83/NL_restoration_analysis/releases/tag/v1.0). `provenance/external_assets.csv` records their expected `fits/<study>/...` install paths, sizes, original timestamps, decisions, and accepted SHA-256 identities. `provenance/fit_manifest_v1.0.csv` maps each fit to its release bundle, while `provenance/release_assets.csv` freezes bundle sizes and hashes.
 
-Mechanical compatibility means the retained code, inputs, contracts, model text, initializations, and output schemas execute as tested. Full posterior reproduction additionally requires the external fits; future refitting requires R, JAGS, and substantial computation. This repository does not claim a tested clean-machine recreation of the historical posterior fits.
+Mechanical compatibility means the retained code, inputs, contracts, model text, initializations, and output schemas execute as tested. Full posterior reproduction additionally requires the external fits; future refitting requires R, JAGS, and substantial computation. This repository does not support clean-machine recreation of the historical posterior fits.
 
 ## Requirements
 
